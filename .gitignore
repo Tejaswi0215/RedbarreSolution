@@ -1,0 +1,52 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+logs/*
+*.tmp
+
+# Puppeteer cache / Chromium downloads
+.cache/
+.chromium/
+puppeteer_cache/
+tmp/
+temp/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+.history/
+
+# Build output
+dist/
+build/
+
+# Coverage and test output
+coverage/
+*.lcov
+
+# Optional: Ignore screenshots/videos generated during automation
+screenshots/
+videos/
+
+# Optional: Ignore any generated PDFs or reports
+reports/
+*.pdf
+*.html
